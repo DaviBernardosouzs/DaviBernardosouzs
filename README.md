@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.gif" width="100%" alt="Davi Bernardo — portfólio: PORTFÓLIO em letras gigantes atrás do retrato, as letras se alargam com o mouse">
+<img src="assets/a-hero.webp" width="100%" alt="Davi Bernardo — portfólio: PORTFÓLIO em letras gigantes atrás do retrato, as letras se alargam com o mouse">
 
 <br>
 
@@ -13,7 +13,7 @@
 <br>
 
 <a id="sobre"></a>
-<img src="assets/h-sobre.png" width="100%" alt="01 / SOBRE">
+<img src="assets/h-sobre.webp" width="100%" alt="01 / SOBRE">
 
 Sou o Davi, desenvolvedor back-end. Estudo Ciência da Computação na Unileste e sou estagiário na **Servla Data Center**.
 
@@ -33,7 +33,7 @@ fora do código: Física · Astrofísica · Escrita
 <br>
 
 <a id="projetos"></a>
-<img src="assets/h-projetos.png" width="100%" alt="02 / PROJETOS">
+<img src="assets/h-projetos.webp" width="100%" alt="02 / PROJETOS">
 
 | # | Projeto | O que é | Tecnologias |
 |---|---|---|---|
@@ -50,7 +50,7 @@ Também: [JWT Auth Service](https://github.com/DaviBernardosouzs/Jwt-Auth-Servic
 <br>
 
 <a id="stack"></a>
-<img src="assets/h-stack.png" width="100%" alt="03 / STACK">
+<img src="assets/h-stack.webp" width="100%" alt="03 / STACK">
 
 | Área | Tecnologias |
 |---|---|
@@ -64,7 +64,7 @@ Também: [JWT Auth Service](https://github.com/DaviBernardosouzs/Jwt-Auth-Servic
 <br>
 
 <a id="infra"></a>
-<img src="assets/h-infra.png" width="100%" alt="03.1 / INFRAESTRUTURA E ARQUITETURA">
+<img src="assets/h-infra.webp" width="100%" alt="03.1 / INFRAESTRUTURA E ARQUITETURA">
 
 | | |
 |---|---|
@@ -74,7 +74,7 @@ Também: [JWT Auth Service](https://github.com/DaviBernardosouzs/Jwt-Auth-Servic
 | **Banco de dados** | SQL avançado (JOINs, CTEs, window functions) · índices B-tree, GiST, GIN · transações ACID, deadlocks, replicação, failover e backup |
 
 <a id="ia"></a>
-<img src="assets/h-ia.png" width="100%" alt="03.2 / IA NA PRÁTICA">
+<img src="assets/h-ia.webp" width="100%" alt="03.2 / IA NA PRÁTICA">
 
 Transformar modelos de IA em ferramentas úteis: assistentes que usam contexto, conversam por voz e se conectam a outros sistemas.
 
@@ -86,34 +86,36 @@ Transformar modelos de IA em ferramentas úteis: assistentes que usam contexto, 
 <br>
 
 <a id="experiencia"></a>
-<img src="assets/h-experiencia.png" width="100%" alt="04 / EXPERIÊNCIA E FORMAÇÃO">
+<img src="assets/h-experiencia.webp" width="100%" alt="04 / EXPERIÊNCIA E FORMAÇÃO">
 
 <div align="center">
-<img src="assets/experiencia.png" width="100%" alt="Experiência: Servla Data Center (estagiário, nov 2026 até agora), Fundação São Francisco Xavier (assistente administrativo, abr a out 2026), Casa do Construtor (estagiário de infraestrutura de rede, jul a nov 2025). Formação: Unileste, bacharelado em Ciência da Computação (2025 a 2028), e Colégio CEST, técnico em Automação Industrial (2023 a 2024).">
+<img src="assets/a-experiencia.webp" width="100%" alt="Experiência: Servla Data Center (estagiário, nov 2026 até agora), Fundação São Francisco Xavier (assistente administrativo, abr a out 2026), Casa do Construtor (estagiário de infraestrutura de rede, jul a nov 2025). Formação: Unileste, bacharelado em Ciência da Computação (2025 a 2028), e Colégio CEST, técnico em Automação Industrial (2023 a 2024).">
 </div>
 
 <br>
 
 <a id="cursos"></a>
-<img src="assets/h-cursos.png" width="100%" alt="06 / CURSOS">
+<img src="assets/h-cursos.webp" width="100%" alt="06 / CURSOS">
 
 <div align="center">
-<img src="assets/cursos.png" width="100%" alt="Cursos da Alura em 2026: Java, Java exceções, Java e refatoração, Testes Automatizados Java, Redes e Protocolos, DevOps (2), Spring Boot 3 e Checkpoint Back-End Java nível 1.">
+<img src="assets/a-cursos.webp" width="100%" alt="Cursos da Alura em 2026: Java, Java exceções, Java e refatoração, Testes Automatizados Java, Redes e Protocolos, DevOps (2), Spring Boot 3 e Checkpoint Back-End Java nível 1.">
 </div>
 
 <br>
 
 <a id="numeros"></a>
-<img src="assets/h-numeros.png" width="100%" alt="NÚMEROS">
+<img src="assets/h-numeros.webp" width="100%" alt="NÚMEROS">
 
 <div align="center">
-<img src="assets/numeros.png" width="100%" alt="415 commits, 26 repositórios públicos, 9 cursos, 36 dias com commit no último ano, 117 commits no melhor dia e 5 dias seguidos">
+<img src="assets/a-numeros.webp" width="100%" alt="415 commits, 26 repositórios públicos, 9 cursos, 36 dias com commit no último ano, 117 commits no melhor dia e 5 dias seguidos">
+<br>
+<img src="assets/a-github.webp" width="100%" alt="Calendário de contribuições do último ano surgindo quadrado a quadrado: 415 commits na conta">
 </div>
 
 <br>
 
 <a id="contribuicoes"></a>
-<img src="assets/h-contribuicoes.png" width="100%" alt="GITHUB / CONTRIBUIÇÕES">
+<img src="assets/h-contribuicoes.webp" width="100%" alt="GITHUB / CONTRIBUIÇÕES">
 
 <div align="center">
 <picture>
@@ -125,11 +127,11 @@ Transformar modelos de IA em ferramentas úteis: assistentes que usam contexto, 
 <br>
 
 <a id="contato"></a>
-<img src="assets/h-contato.png" width="100%" alt="07 / CONTATO">
+<img src="assets/h-contato.webp" width="100%" alt="07 / CONTATO">
 
 <div align="center">
 
-<img src="assets/contato.png" width="100%" alt="davi, em letras arredondadas com gradiente roxo">
+<img src="assets/a-contato.webp" width="100%" alt="davi, em letras arredondadas com gradiente roxo">
 
 <br>
 
